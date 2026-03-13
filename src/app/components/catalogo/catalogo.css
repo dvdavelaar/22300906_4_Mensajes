@@ -21,6 +21,15 @@ h1 {
     letter-spacing: 2px;
 }
 
+/* Título */
+p {
+    text-align: left;
+    font-size: 15px;
+    color: #FAFAF8; /* blanco suave */
+    margin: 0;
+    letter-spacing: 2px;
+}
+
 /* Contenedor de productos (horizontal) */
 section {
     display: flex;
